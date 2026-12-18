@@ -5,12 +5,19 @@ osushiがレネクトンとカミールを通じてTOPレーンを体系的に�
 ## プレイヤー情報
 
 - プレイヤー：osushi
-- Riot ID：時すでにお寿司#sushi（JP）
-- OP.GG：[戦績ページ](https://op.gg/lol/summoners/jp/%E6%99%82%E3%81%99%E3%81%A7%E3%81%AB%E3%81%8A%E5%AF%BF%E5%8F%B8-sushi)
 - メインロール：TOP
 - 使用チャンピオン：レネクトン（70%）、カミール（30%）
 - 管理開始日：2026-12-18（JST）
 - 管理者：Muse、ChatGPT、Dot
+
+## 管理対象アカウント（JP）
+
+| 記録ID | 用途 | Riot ID | OP.GG |
+| --- | --- | --- | --- |
+| main | メイン | 時すでにお寿司#sushi | [戦績ページ](https://op.gg/lol/summoners/jp/%E6%99%82%E3%81%99%E3%81%A7%E3%81%AB%E3%81%8A%E5%AF%BF%E5%8F%B8-sushi) |
+| practice | 練習用サブ | ネタとシャリfeat醤油#sushi | [戦績ページ](https://op.gg/ja/lol/summoners/jp/%E3%83%8D%E3%82%BF%E3%81%A8%E3%82%B7%E3%83%A3%E3%83%AAfeat%E9%86%A4%E6%B2%B9-sushi) |
+
+試合記録にはアカウントを明記し、ランク・LP・勝率はアカウント別に評価する。初期100戦の対象条件を満たす練習は両アカウントから集計する（暫定運用）。
 
 ## 学習の原則
 
