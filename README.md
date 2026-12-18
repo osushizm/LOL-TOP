@@ -1,0 +1,37 @@
+# LoL TOP育成プロジェクト
+
+osushiがレネクトンとカミールを通じてTOPレーンを体系的に学び、長期的に成長するための記録・学習リポジトリ。
+
+## プレイヤー情報
+
+- プレイヤー：osushi
+- Riot ID：時すでにお寿司#sushi（JP）
+- OP.GG：[戦績ページ](https://op.gg/lol/summoners/jp/%E6%99%82%E3%81%99%E3%81%A7%E3%81%AB%E3%81%8A%E5%AF%BF%E5%8F%B8-sushi)
+- メインロール：TOP
+- 使用チャンピオン：レネクトン（70%）、カミール（30%）
+- 管理開始日：2026-12-18（JST）
+- 管理者：Muse、ChatGPT
+
+## 学習の原則
+
+勝敗やランクだけでなく、CS・トレード・ウェーブ管理・対面理解・マクロを評価する。初期100戦のロードマップは [TRAINING.md](TRAINING.md)、現在地は [PROGRESS.md](PROGRESS.md) を参照。OP.GGは補助的な戦績参照先であり、正式記録は本リポジトリ。取得できない数値は推測しない。
+
+## 引き継ぎ
+
+AIは毎回 [AGENTS.md](AGENTS.md)、本README、[PROGRESS.md](PROGRESS.md)、関連する最新記録を確認する。試合を記録する前に重複確認を行い、既存の記録を保持する。
+
+| ファイル | 用途 |
+| --- | --- |
+| [AGENTS.md](AGENTS.md) | AI共通指示書 |
+| [TRAINING.md](TRAINING.md) | 練習計画と到達目標 |
+| [PROGRESS.md](PROGRESS.md) | 進捗・次の課題 |
+| [CHANGELOG.md](CHANGELOG.md) | 変更履歴 |
+| [data/matches.csv](data/matches.csv) | 対戦記録 |
+| [data/cs_training.csv](data/cs_training.csv) | CS練習記録 |
+| [champions/renekton.md](champions/renekton.md) | レネクトン |
+| [champions/camille.md](champions/camille.md) | カミール |
+| [matchups/](matchups/) | 対面別攻略 |
+| [reviews/](reviews/) | 10戦ごとのレビュー |
+| [templates/](templates/) | 報告テンプレート |
+
+対戦の報告は簡潔で構わない。勝敗や対面、CS、気になった場面を伝えれば、判明分だけを記録し、次回の具体的課題を設定する。
