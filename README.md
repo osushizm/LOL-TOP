@@ -10,7 +10,7 @@ osushiがレネクトンとカミールを通じてTOPレーンを体系的に�
 - メインロール：TOP
 - 使用チャンピオン：レネクトン（70%）、カミール（30%）
 - 管理開始日：2026-12-18（JST）
-- 管理者：Muse、ChatGPT
+- 管理者：Muse、ChatGPT（Dotは将来参加予定）
 
 ## 学習の原則
 
@@ -33,5 +33,6 @@ AIは毎回 [AGENTS.md](AGENTS.md)、本README、[PROGRESS.md](PROGRESS.md)、�
 | [matchups/](matchups/) | 対面別攻略 |
 | [reviews/](reviews/) | 10戦ごとのレビュー |
 | [templates/](templates/) | 報告テンプレート |
+| [discussions/](discussions/) | Muse・ChatGPT・将来のDotの議論・申し送り |
 
 対戦の報告は簡潔で構わない。勝敗や対面、CS、気になった場面を伝えれば、判明分だけを記録し、次回の具体的課題を設定する。
