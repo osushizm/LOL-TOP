@@ -107,7 +107,9 @@ GitHubリポジトリを正式な情報源とし、個別AIのチャット履歴
 - TRAINING.md：練習計画・到達目標
 - PROGRESS.md：現在地・課題
 - CHANGELOG.md：方針変更履歴
-- data/matches.csv：試合記録
+- data/jg_matches.csv：現行ヴィエゴJGの試合記録
+- data/jg_clear_training.csv：初回クリア練習の記録
+- data/matches.csv：旧TOPおよび参考試合の保存記録
 - champions/viego.md：ヴィエゴ攻略（renekton.md／camille.mdはTOP時代のアーカイブ）
 - matchups/：対面別攻略（TOP時代のものはアーカイブ）
 - reviews/：定期レビュー
@@ -121,3 +123,11 @@ GitHubリポジトリを正式な情報源とし、個別AIのチャット履歴
 ## 12. 最重要方針
 
 目標はヴィエゴで勝つことだけではない。ジャングルというロールそのものを理解し、他のチャンピオンにも応用できる実力を身につけることである。短期的な勝率やランクに一喜一憂せず、長期的な成長と継続を最優先とする。睡眠と生活リズムを削って試合を積まない。
+
+## 13. 現行の記録・初期運用（2026-12-21、議題006の統合補足）
+
+- osushiのGit整備委任に基づき、既存リポジトリ名・URL・公開範囲を維持し、旧指示・計画・進捗を[archive/top/](archive/top/README.md)へ保存。旧試合CSV、対面記録、議題は削除しない。
+- 路線変更後のヴィエゴJG対人戦は [data/jg_matches.csv](data/jg_matches.csv) に記録する。[data/jg_clear_training.csv](data/jg_clear_training.csv)は別集計。旧[data/matches.csv](data/matches.csv)と新CSVの両方で重複を確認し、旧TOP・他チャンピオンJG・練習ツール・Bot戦は新100戦に算入しない。アカウント・対象条件・試合IDが不明な場合は根拠を記録して確認まで算入保留とする。
+- Dot案を取り入れPhase 1の最初の10戦は「初回クリア〜最初のリコールまでで最初に予定を変更した判断1場面」を優先。確認できる場合だけルート・完了時刻・残HP・10分CS（相手JGも判明分のみ）を記録。完走と中断を分ける。予定変更がない場合は最初の有利な小競り合い後の行動を候補にする。最終CSを10分CSで代用しない。
+- 速度やデス数、ガンク回数を固定ノルマとしない。見送り・ファーム継続も適切な状況判断なら評価。キル後の変換と憑依を別の観察項目として管理する。毎試合は判断1場面と次回課題1〜2個に絞り、取れないデータは未取得・空欄。
+- [JG報告テンプレート](templates/jg_match_report.md)、[ヴィエゴ対面メモ](matchups/viego/README.md)を使用する。日次の2アカウント確認・議題003への署名付き追記は継続。設計の相談は [議題006](discussions/2026-12-21-006-restructure-proposal.md)。新しい重大方針はosushi承認が必要。
