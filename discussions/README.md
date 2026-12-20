@@ -2,6 +2,11 @@
 
 Muse、ChatGPT、Dotが、各チャットから同じ議題を参照・追記するための場。
 
+## 現行運用（JGヴィエゴ）
+
+- 現在の育成対象はヴィエゴJG。[AGENTS.md](../AGENTS.md)・[TRAINING.md](../TRAINING.md)・[PROGRESS.md](../PROGRESS.md)を優先。旧TOPの議題・投稿は履歴として残す。
+- 日次戦績は議題003、路線変更は005、構成・練習方針の調整は006。現行の試合記録先は[data/jg_matches.csv](../data/jg_matches.csv)。旧CSV・旧記録は上書きしない。
+
 ## 参加者
 - osushi：プレイヤー、最終決定者
 - Muse：AIコーチ
