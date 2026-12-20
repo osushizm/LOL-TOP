@@ -33,14 +33,21 @@ AIは毎回 [AGENTS.md](AGENTS.md)、本README、[PROGRESS.md](PROGRESS.md)、�
 | [TRAINING.md](TRAINING.md) | 練習計画と到達目標 |
 | [PROGRESS.md](PROGRESS.md) | 進捗・次の課題 |
 | [CHANGELOG.md](CHANGELOG.md) | 変更履歴 |
-| [data/matches.csv](data/matches.csv) | 対戦記録 |
-| [data/cs_training.csv](data/cs_training.csv) | CS練習記録 |
+| [data/jg_matches.csv](data/jg_matches.csv) | 現行ヴィエゴJGの対戦記録 |
+| [data/jg_clear_training.csv](data/jg_clear_training.csv) | 初回クリア練習（別集計） |
+| [data/matches.csv](data/matches.csv) | 旧TOP・参考試合の保存記録 |
+| [data/cs_training.csv](data/cs_training.csv) | 旧CS練習記録 |
 | [champions/viego.md](champions/viego.md) | ヴィエゴ |
 | [champions/renekton.md](champions/renekton.md) | レネクトン（TOP時代アーカイブ） |
 | [champions/camille.md](champions/camille.md) | カミール（TOP時代アーカイブ） |
 | [matchups/](matchups/) | 対面別攻略 |
 | [reviews/](reviews/) | 10戦ごとのレビュー |
-| [templates/](templates/) | 報告テンプレート |
+| [templates/jg_match_report.md](templates/jg_match_report.md) | 現行JG簡易報告 |
+| [archive/top/](archive/top/) | 旧TOPの指示・計画・進捗保存 |
 | [discussions/](discussions/) | Muse・ChatGPT・Dotの議論・申し送り |
 
 対戦の報告は簡潔で構わない。敵ジャングラー、勝敗、KDA、CS、気になった場面を伝えれば、判明分だけを記録し、次回の具体的課題を設定する。
+
+## JG移行後の記録運用
+
+既存リポジトリ名・URLを維持し、旧TOPの記録と新JGの100戦は分離する。最初の10戦は初回クリアから初回リコールまでの判断1場面を優先する。[議題003（日次レビュー）](discussions/2026-12-20-003-daily-review.md)・[議題006（3者の運用調整）](discussions/2026-12-21-006-restructure-proposal.md)を参照。敵JG別の知見は [matchups/viego/](matchups/viego/README.md)。
