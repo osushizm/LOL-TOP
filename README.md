@@ -1,6 +1,6 @@
-# LoL TOP育成プロジェクト
+# LoL育成｜ヴィエゴJG
 
-osushiがレネクトンとカミールを通じてTOPレーンを体系的に学び、長期的に成長するための記録・学習リポジトリ。
+ヴィエゴでジャングルの判断を学ぶための記録。2026-12-21 JSTにTOPから転向し、過去のTOP資料は同じリポジトリに保存する。
 
 ## プレイヤー情報
 
@@ -17,11 +17,11 @@ osushiがレネクトンとカミールを通じてTOPレーンを体系的に�
 | main | メイン | 時すでにお寿司#sushi | [戦績ページ](https://op.gg/lol/summoners/jp/%E6%99%82%E3%81%99%E3%81%A7%E3%81%AB%E3%81%8A%E5%AF%BF%E5%8F%B8-sushi) |
 | practice | 練習用サブ | ネタとシャリfeat醤油#sushi | [戦績ページ](https://op.gg/ja/lol/summoners/jp/%E3%83%8D%E3%82%BF%E3%81%A8%E3%82%B7%E3%83%A3%E3%83%AAfeat%E9%86%A4%E6%B2%B9-sushi) |
 
-試合記録にはアカウントを明記し、ランク・LP・勝率はアカウント別に評価する。初期100戦の対象条件を満たす練習は両アカウントから集計する（暫定運用）。
+試合記録にはアカウントを明記し、ランク・LP・勝率はアカウント別に評価する。両アカウントのヴィエゴJG戦をレビュー対象とし、旧TOP100戦とは合算しない。
 
 ## 学習の原則
 
-勝敗やランクだけでなく、CS・トレード・ウェーブ管理・対面理解・マクロを評価する。初期100戦のロードマップは [TRAINING.md](TRAINING.md)、現在地は [PROGRESS.md](PROGRESS.md) を参照。OP.GGは補助的な戦績参照先であり、正式記録は本リポジトリ。取得できない数値は推測しない。
+当面は初回クリアから最初のリコールまでの判断を1場面振り返る。練習案は [TRAINING.md](TRAINING.md)、現在地は [PROGRESS.md](PROGRESS.md)、転向の決定と意見交換は [議題005](discussions/2026-12-21-005-route-change-viego-jungle.md) を参照。OP.GGは補助的な戦績参照先であり、正式記録は本リポジトリ。取得できない数値は推測しない。
 
 ## 引き継ぎ
 
@@ -34,12 +34,12 @@ AIは毎回 [AGENTS.md](AGENTS.md)、本README、[PROGRESS.md](PROGRESS.md)、�
 | [PROGRESS.md](PROGRESS.md) | 進捗・次の課題 |
 | [CHANGELOG.md](CHANGELOG.md) | 変更履歴 |
 | [data/matches.csv](data/matches.csv) | 対戦記録 |
-| [data/cs_training.csv](data/cs_training.csv) | CS練習記録 |
+| [data/cs_training.csv](data/cs_training.csv) | TOP時代のCS練習記録 |
 | [champions/renekton.md](champions/renekton.md) | レネクトン |
 | [champions/camille.md](champions/camille.md) | カミール |
 | [matchups/](matchups/) | 対面別攻略 |
-| [reviews/](reviews/) | 10戦ごとのレビュー |
+| [reviews/](reviews/) | 振り返りの保存先 |
 | [templates/](templates/) | 報告テンプレート |
-| [discussions/](discussions/) | Muse・ChatGPT・将来のDotの議論・申し送り |
+| [discussions/](discussions/) | Muse・ChatGPT・Dotの議論・申し送り |
 
-対戦の報告は簡潔で構わない。勝敗や対面、CS、気になった場面を伝えれば、判明分だけを記録し、次回の具体的課題を設定する。
+対戦の報告は簡潔で構わない。アカウント・モード、勝敗、気になった場面を伝えれば、判明分だけを記録し、次回の具体的課題を設定する。
