@@ -21,3 +21,7 @@
 - 憑依はできるからといって毎回行う必要はない。安全に活用できるか、借りた能力で何をするかを確認する。キル後のオブジェクト・視界・リコール等の変換も別に観察する。
 - [Riot公式チャンピオン情報](https://www.leagueoflegends.com/ja-jp/champions/viego/)、[公式スキル紹介（実装前資料）](https://www.leagueoflegends.com/ja-jp/event/viego-abilities-rundown/)。Riotの説明ではキルだけでなくアシストによる関与でも憑依の機会が生じる。現行パッチの数値・ビルド・ルーンは別途確認し、未確認の固定ビルドは置かない。
 - [敵JG別メモ](../matchups/viego/README.md)、[実戦記録](../data/jg_matches.csv)、[クリア練習](../data/jg_clear_training.csv)。
+
+## 実戦研究
+
+- [26.24 ヴィエゴJG研究・実戦プレイブック](viego-jg-guide-26.24.md)：スキル、長所短所、ガンク・ファーム・オブジェクト・集団戦・憑依の判断基準。初期ロードマップを変更しない研究用資料。
