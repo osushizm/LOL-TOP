@@ -14,3 +14,11 @@
 - https://lolalytics.com/pt/lol/viego/vs/warwick/build/?tier=gold
 - https://www.leagueoflegends.com/en-us/champions/warwick/
 - https://wiki.leagueoflegends.com/en-us/Warwick
+
+## osushi本人の実戦（2026-12-22 JST、個別試合パッチ未確認）
+
+- jg-003、練習用サブ、ランク敗北、19:08、ヴィエゴ1/4/0、CS107（5.6/分）、Lv10。ワーウィック5/0/4、CS140（7.3/分）、Lv12、チーム総キル2対18。両者JGはスマイト・クエスト報酬で確認した。
+- 事実：終了時点でCS差-33、レベル差-2。本人ダメージ3783、敵JG7104。キル関与50%はチーム2キル中1キルに関与した値。
+- 仮説：初回遭遇で長期戦を選んだ／味方が寄れない戦闘に入った／先にレーンが崩れた等の可能性があるが、映像未確認のため一切断定しない。
+- 次回検証：最初の交戦で味方の寄りと敵Eを確認したか、危険ならキャンプ継続・反対側取得を選べたか。最初のデスが敵JGとの戦闘かも未確認。
+- 出典：[OP.GG個別結果](https://op.gg/lol/summoners/jp/%E3%83%8D%E3%82%BF%E3%81%A8%E3%82%B7%E3%83%A3%E3%83%AAfeat%E9%86%A4%E6%B2%B9-sushi/matches/V8Ikla0v46A_aUaqtu8Urcw3KWJDFjV3/1797867987000)、[試合CSV](../../data/jg_matches.csv)。
