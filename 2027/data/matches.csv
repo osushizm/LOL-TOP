@@ -1,0 +1,1 @@
+record_id,riot_match_id,source_match_key,account_id,played_at_jst,time_basis,patch,mode,role,champion,opponent,identity_status,scope,result,kills,deaths,assists,duration_sec,cs_10m,opponent_cs_10m,cs_end,opponent_cs_end,champion_damage,kp_pct,source_url,verified_at_jst,recorded_by,notes

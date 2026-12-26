@@ -1,0 +1,1 @@
+decision_id,record_id,skill_id,game_time_sec,scene,visible_info,chosen_action,alternative_action,reason,actual_result,opportunity_cost,evidence_type,evidence_ref,user_self_assessment,ai_inference,grade,score_reason,next_focus,reviewed_at_jst,reviewed_by
