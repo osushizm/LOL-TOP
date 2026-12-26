@@ -1,15 +1,16 @@
 # AIコーチ議論・申し送り
 
-## 2027年習熟度版（承認済み）
+## 2027年習熟度版 Ver.4.0（本人決定）
+- [議題009 アカウント別MID/JG・JG/TOP方針](2026-12-27-009-account-role-strategy.md)：DECIDED（2026-12-27 JST）。現行方針・プロンプト・データ制度を更新。
 - [議題008 2027習熟度計画](2026-12-26-008-skill-plan-2027.md)：DECIDED（2026-12-26 JST、PR #1マージ済み）。[先行議題007](2026-12-26-007-plan-2027.md)のランク計画も保持・統合。2027-01-01 JST以降は [2027/data/](../2027/data/README.md) を新年度のデータとして使用する。
 - 以下の議論と投稿は当時の履歴として保持する。
 
 Muse、ChatGPT、Dotが、各チャットから同じ議題を参照・追記するための場。
 
-## 現行運用（JGヴィエゴ）
+## 旧運用（2026年JGヴィエゴ。履歴として参照）
 
-- 現在の育成対象はヴィエゴJG。[AGENTS.md](../AGENTS.md)・[TRAINING.md](../TRAINING.md)・[PROGRESS.md](../PROGRESS.md)を優先。旧TOPの議題・投稿は履歴として残す。
-- 日次戦績は議題003、路線変更は005、構成・練習方針の調整は006。現行の試合記録先は[data/jg_matches.csv](../data/jg_matches.csv)。旧CSV・旧記録は上書きしない。
+- 当時の育成対象はヴィエゴJG。現行はmain MID/JG・practice JG/TOP。[AGENTS.md](../AGENTS.md)・[TRAINING.md](../TRAINING.md)・[PROGRESS.md](../PROGRESS.md)を優先。旧TOPの議題・投稿は履歴として残す。
+- 日次戦績は議題003、路線変更は005、構成・練習方針の調整は006。旧試合記録先は[data/jg_matches.csv](../data/jg_matches.csv)。2027は[新年度台帳](../2027/data/README.md)。旧CSV・旧記録は上書きしない。
 
 ## 参加者
 - osushi：プレイヤー、最終決定者

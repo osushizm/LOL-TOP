@@ -1,2 +1,2 @@
 # 2027 レビュー
-週次・10戦ごと・月次のレビューを保存。重複レビューは必要に応じ統合。ファイル名例 2027-01-31-monthly.md / 2027-02-02-m27-0001-0010.md。 [テンプレート](../templates/review.md)。開始時点はレビュー未実施。
+main/mid、main/jungle、practice/jungle、practice/topの正式対象10戦ごとにレビュー。活動週・月次レビューは併記して統合可。ファイル名例 2027-01-31-monthly.md / 2027-02-02-main-mid-001-010.md。 [テンプレート](../templates/review.md)。年始はレビュー未実施。

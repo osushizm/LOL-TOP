@@ -18,3 +18,7 @@
 
 ## 12/26先行ランク計画の保存
 本作業中に追加された[先行計画のコミット e059355](https://github.com/osushizm/LOL-TOP/tree/e05935551e224d2acca4cb8281fc12117261cff3)も保持。原本8文書を [pre-rebuild-2027/](pre-rebuild-2027/) に保存した。元パスのリンクは上の固定コミットで参照可能。旧2026/12/24スナップショットも上記のまま保持。
+
+
+## Ver.3.0（ヴィエゴJG中心）旧方針
+2026-12-27の本人決定でmain MID/JG・practice JG/TOPへ変更。変更前の承認済みVer.3.0を [pre-role-change-v3/](pre-role-change-v3/README.md) に保存。元データ、旧AI討議、研究は変更しない。現行の指示は[AGENTS.md](../../AGENTS.md)。
