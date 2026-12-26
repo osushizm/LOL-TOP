@@ -1,6 +1,18 @@
-# LoL JGヴィエゴ育成プロジェクト
+# LoL JUNGLE PERFECT PLAN 2027
 
 osushiがジャングルとヴィエゴを体系的に学び、長期的に成長するための記録・学習リポジトリ。2026-12-21にTOPプロジェクト（レネクトン／カミール）から路線変更し、TOP時代の記録はアーカイブとして残す。
+
+## 2027年の方針
+
+ヴィエゴJGを軸にプレイヤースキルを高め、メインアカウントのソロランク上昇に結びつける。12/26に2027年版を再構築。Gold復帰、Platinum IV到達、Emerald IV挑戦は暫定目標案（osushi確認と実測により調整）。サブは練習と検証、メインは成果を測る主軸。
+
+- [年間ロードマップ](ROADMAP-2027.md)
+- [最優先TODO](TODO.md)
+- [引継ぎ用プロンプト](HANDOFF.md)
+- [練習計画・Phase](TRAINING.md)
+- [現在地](PROGRESS.md)
+
+過去のTOP・JG・研究記録と各AIの意見は保持し、2027年のランク制度やパッチに合わせて更新する。年初の最優先は同条件クリアの実測と判断1場面の記録。
 
 ## プレイヤー情報
 
@@ -25,11 +37,14 @@ osushiがジャングルとヴィエゴを体系的に学び、長期的に成�
 
 ## 引き継ぎ
 
-AIは毎回 [AGENTS.md](AGENTS.md)、本README、[PROGRESS.md](PROGRESS.md)、関連する最新記録を確認する。試合を記録する前に重複確認を行い、既存の記録を保持する。
+AIは毎回 [AGENTS.md](AGENTS.md)、本README、[ROADMAP-2027.md](ROADMAP-2027.md)、[TRAINING.md](TRAINING.md)、[PROGRESS.md](PROGRESS.md)、[TODO.md](TODO.md)、[CHANGELOG.md](CHANGELOG.md)、関連する最新記録を確認する。試合を記録する前に重複確認を行い、既存の記録を保持する。
 
 | ファイル | 用途 |
 | --- | --- |
 | [AGENTS.md](AGENTS.md) | AI共通指示書 |
+| [ROADMAP-2027.md](ROADMAP-2027.md) | 年間目標・計画 |
+| [TODO.md](TODO.md) | 次回の着手順 |
+| [HANDOFF.md](HANDOFF.md) | 新規スレッドへの引継ぎプロンプト |
 | [TRAINING.md](TRAINING.md) | 練習計画と到達目標 |
 | [PROGRESS.md](PROGRESS.md) | 進捗・次の課題 |
 | [CHANGELOG.md](CHANGELOG.md) | 変更履歴 |
