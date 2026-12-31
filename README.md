@@ -9,6 +9,8 @@
 | main | 時すでにお寿司#sushi | MID / JG | 実戦・ランク成果 | [OP.GG](https://op.gg/lol/summoners/jp/時すでにお寿司-sushi) |
 | practice | ネタとシャリfeat醤油#sushi | JG / TOP | 練習・検証 | [OP.GG](https://op.gg/ja/lol/summoners/jp/ネタとシャリfeat醤油-sushi) |
 
+**2027年の正式目標：メインはMID主軸でPlatinum、サブはJG主軸でGold。** 2026-12-31本人決定（[議題011](discussions/2026-12-31-011-rank-goals-2027.md)）。
+
 希望順は左が第1希望。実ロールで個別記録する。JG研究はヴィエゴを引き継ぎ、MID重点ピックはアーリ＋アニー、TOPはレネクトン＋ガレン（2026-12-27本人決定、議題010）。アカウント・ロール・モード・チャンピオン別に比較。
 
 ## 最初に読む
