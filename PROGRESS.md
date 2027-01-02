@@ -1,10 +1,10 @@
 # 2027 現在地 — アカウント別育成 Ver.4.0
 
-更新：2027-01-01 19:54 JST / Dot。2027正式台帳の初回観測を反映。判断評価済は0・1・2の評価可能な場面数（NAは別）。
+更新：2027-01-02 19:43 JST / Dot。2027正式台帳の新着を反映。判断評価済は0・1・2の評価可能な場面数（NAは別）。
 
 | 区分 | 用途 | 2027正式対象戦 | 判断評価済 | 基準 |
 |---|---|---:|---:|---|
-| main MID | 主実戦・ランク | 1 | 0（NA 1） | 測定中 |
+| main MID | 主実戦・ランク | 2 | 0（NA 2） | 測定中 |
 | main JG | 副ロール | 0 | 0 | 未測定 |
 | practice JG | 反復・検証 | 0 | 0 | 未測定 |
 | practice TOP | レーン学習 | 0 | 0 | 未測定 |
@@ -76,3 +76,8 @@ mainの新着はノーマルMID アニー対アーリ勝利（4/7/8、CS189 vs 2
 - main MID 1戦1勝（Normal）：[リサンドラ対マルザハール](https://op.gg/lol/summoners/jp/時すでにお寿司-sushi/matches/Q8GWAl7O2H35tSa5Xi57Swe2XQTElAbC/1798774062000)、32:50、9/4/7、CS221（6.7/分）対257（7.8/分）、KP53%、対人ダメージ25,948対26,591。両者MID報酬あり・2027-01-01 12:27:42 JST（OP.GG createdAt、表示セッション11:54–12:27）。試合単位パッチ・Riot ID未取得、安定個別キーで同定。practice新着なし。
 - 台帳：[matches.csv](2027/data/matches.csv) m27-0001、[decisions.csv](2027/data/decisions.csv) d27-0001（B/NA、時刻と判断材料不足）、[rank_snapshots.csv](2027/data/rank_snapshots.csv) 初回各1件。正式件数 main MID 1、main JG 0、practice JG 0、practice TOP 0。ノーマルとランクは区別。新年度前の記録とは混ぜない。
 - キル関与16、4デスで勝った結果は良いがCS差-36が残る。初回リコールまでの安全なCS・交戦を1場面だけ検証。対面との差の発生時刻や判断の質は未確認。リサンドラ1勝で重点ピック変更はせず、議題012の提案は本人承認待ち。
+
+## 2027-01-02 19:43 JST｜正式対象1戦追加（Dot）
+- 両OP.GG戦績更新後、main Gold IV 34LP（40勝30敗、-17LP・1敗）、practice Silver IV 62LP（12勝12敗、新着なし）。旧シーズンの年内観測。変更したmainのみランク観測を追記。
+- main MID: [リサンドラ対メル](https://op.gg/lol/summoners/jp/%E6%99%82%E3%81%99%E3%81%A7%E3%81%AB%E3%81%8A%E5%AF%BF%E5%8F%B8-sushi/matches/Q8GWAl7O2H3sDw-gpN04QKRaHoIEKZX_/1798823575000)、Solo/Duo敗北、20:14、1/5/0、CS118（5.8/分）対177（8.7/分）、KP9%、対人ダメージ2,952対15,897。相手11/0/2。チーム11対23キル。両者MID報酬確認。createdAt 01/02 02:12:55 JST（表示セッション01:52–02:12、厳密な時刻定義・Riot match ID・試合パッチ未取得、サイト案内16.24）。
+- m27-0002、d27-0002（B/NA）、mainランク観測を記録。正式件数 main MID 2（1勝1敗、Normal 1勝・Solo/Duo 1敗）、main JG・practice JG・practice TOP 0。判断評価可能数0、NA 2。レーン差の発生理由は未確認。次は最初のリコール前の1ウェーブで、安全に取れるCSと見送るCSの判断を検証する。ピック変更は未承認。
